@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Kai6Iu/cross-border-tariff-status-mcp",
+  "title": "Cross-Border HS Tariff, VAT & 21-Vendor AI Status MCP",
+  "description": "2026 HS import duties (US Sec 301/EU IOSS/JP), 21 AI/Cloud vendor statuses, global VAT & ECB FX.",
+  "repository": {
+    "url": "https://github.com/Kai6Iu/cross-border-tariff-status-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://kai6iu-pro-apps.pages.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kai6iu-mcp-trade-status.pages.dev/mcp"
+    }
+  ]
+}
