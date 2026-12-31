@@ -14,3 +14,22 @@ https://kai6iu-mcp-trade-status.pages.dev/mcp
 - **Interactive Web Apps & Calculators**: https://kai6iu-pro-apps.pages.dev/
 - **48 Live Status / Country / Tariff Checkers**: https://kai6iu-api-status-hub.pages.dev/
 - **All 20 APIs Hub**: https://kai6iu.github.io/
+
+## Free Trial & Unlimited Production Access (`X-RapidAPI-Key`)
+
+- **Free Demo**: Includes **8 free live tool calls per IP per UTC day** (shared across Kai6Iu remote MCP servers) with zero signup required.
+- **Unlimited Production PRO ($2.99–$4.99/mo)**: Subscribe on [RapidAPI Hub](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api) and pass your key via `X-RapidAPI-Key` (or `Authorization: Bearer <KEY>`) so every production call routes directly through RapidAPI metered billing.
+- **Server Card**: `https://kai6iu-mcp-trade-status.pages.dev/.well-known/mcp/server-card.json` · [All 20 APIs & 8 MCP Servers](https://kai6iu.github.io/)
+
+```json
+{
+  "mcpServers": {
+    "kai6iu-mcp-trade-status": {
+      "url": "https://kai6iu-mcp-trade-status.pages.dev/mcp",
+      "headers": {
+        "X-RapidAPI-Key": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}
+```
