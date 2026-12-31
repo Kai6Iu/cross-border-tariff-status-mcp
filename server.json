@@ -7,8 +7,17 @@
     "url": "https://github.com/Kai6Iu/cross-border-tariff-status-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://kai6iu-pro-apps.pages.dev/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kai6Iu/Kai6Iu.github.io/main/icons/01_tariff.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
